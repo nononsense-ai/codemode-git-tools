@@ -1,0 +1,18 @@
+# Node / build
+node_modules/
+dist/
+
+# Cloudflare / Wrangler local state
+.wrangler/
+
+# Secrets (copy .dev.vars.example to .dev.vars)
+.dev.vars
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

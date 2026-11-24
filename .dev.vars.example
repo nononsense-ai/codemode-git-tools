@@ -1,0 +1,3 @@
+OPENROUTER_API_KEY=your-openrouter-key
+# Optional: defaults to openrouter/free
+MODEL_ID=openrouter/free

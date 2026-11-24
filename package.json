@@ -1,0 +1,27 @@
+{
+  "name": "codemode-git-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Codemode demo: an agent that reads staged git diffs and commits with human approval",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "deploy": "vite build && wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "types": "wrangler types"
+  },
+  "dependencies": {
+    "@cloudflare/codemode": "^0.5.6",
+    "@openrouter/ai-sdk-provider": "^3.1.0",
+    "agents": "^0.34.0",
+    "ai": "^7.0.179",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.70.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "wrangler": "^4.166.0"
+  }
+}
